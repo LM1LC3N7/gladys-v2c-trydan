@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of V2C (with its trademark notice)
@@ -66,7 +68,8 @@ the notes of the version's GitHub Release.
 - "Test the connection" button; documentation in English and French;
   `LICENSE` and `THIRD_PARTY_NOTICES.md` (pytrydan, MIT) shipped in the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-v2c-trydan/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-v2c-trydan/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-v2c-trydan/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-v2c-trydan/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-v2c-trydan/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-v2c-trydan/releases/tag/v0.1.1
