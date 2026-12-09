@@ -4,9 +4,11 @@ Affiche votre borne de recharge **V2C Trydan** dans Gladys, par son **API
 locale** : sans cloud, sans compte, directement sur votre réseau.
 
 > **API non officielle, module jamais testé avec une vraie borne.**
-> Sans lien avec V2C. Il parle à l'API locale de la borne comme la
+> Il parle à l'API locale de la borne comme la
 > bibliothèque pytrydan (utilisée par Home Assistant). V2C peut la changer
 > sans prévenir.
+>
+> V2C et son logo sont des marques de Negocios Inteligentes 7Experience S.L. Cette intégration est non officielle, sans lien avec V2C ni avec Negocios Inteligentes 7Experience S.L., et non approuvée par l'une ou l'autre.
 
 ## Ce que vous obtenez
 

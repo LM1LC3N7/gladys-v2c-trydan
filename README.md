@@ -7,7 +7,9 @@ charging current and its range, energy and duration of the session, pause,
 lock, schedule, dynamic modulation, wiring and solar control mode (read
 only); pause, resume, the charging current and the solar control mode behind
 an off-by-default option. **Unofficial API, never tested with a real
-station. Not affiliated with V2C.**
+station.**
+
+V2C and its logo are trademarks of Negocios Inteligentes 7Experience S.L. This integration is unofficial and is not affiliated with V2C or Negocios Inteligentes 7Experience S.L., nor endorsed or sponsored by either.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

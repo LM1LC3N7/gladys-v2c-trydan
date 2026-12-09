@@ -248,3 +248,4 @@ up to date at the end of every milestone.
   Docker on this PC: the image was not built locally. The store validator
   (`npx github:GladysAssistant/integration-store .`) cannot be run from the
   agent sandbox: to run from the real terminal (`validate.ps1`).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = header image of https://v2charge.com (cropped-v2c-charge-logo-menu.png, black, unmodified); no brand rule found, https://v2charge.com/legal-notice/ has no logo clause. Owner read there: the site is owned by Negocios Inteligentes 7Experience S.L. (V2C).

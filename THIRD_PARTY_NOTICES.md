@@ -57,3 +57,5 @@ only `Paused`, `Intensity` and `DynamicPowerMode` are ever written (never
 `ContractedPower`, `VoltageInstallation` or the LEDs); reads are not retried
 at once (spaced new tries) and writes never; host names resolve to unicast
 IPv4 addresses only.
+
+V2C and its logo are trademarks of Negocios Inteligentes 7Experience S.L. This integration is unofficial and is not affiliated with V2C or Negocios Inteligentes 7Experience S.L., nor endorsed or sponsored by either.

@@ -4,9 +4,11 @@ Shows your **V2C Trydan** charging station in Gladys through its **local
 API**: no cloud, no account, straight on your network.
 
 > **Unofficial API, never tested with a real station.**
-> Not affiliated with V2C. It talks to the local API of the station as the
+> It talks to the local API of the station as the
 > pytrydan library (used by Home Assistant) does. V2C may change it without
 > notice.
+>
+> V2C and its logo are trademarks of Negocios Inteligentes 7Experience S.L. This integration is unofficial and is not affiliated with V2C or Negocios Inteligentes 7Experience S.L., nor endorsed or sponsored by either.
 
 ## What you get
 
